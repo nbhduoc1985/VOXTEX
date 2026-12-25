@@ -967,7 +967,7 @@ MainSettingsTab:CreateSection("Auto Buy Settings")
 
 MainSettingsTab:CreateInput({
     Name = "Buy Interval (in seconds)",
-    CurrentValue = "0.05",
+    CurrentValue = "0.12",
     PlaceholderText = "e.g. 0.1",
     RemoveTextAfterFocusLost = false,
     Flag = "BuyInterval",
